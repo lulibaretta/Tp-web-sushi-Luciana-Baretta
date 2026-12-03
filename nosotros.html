@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aburaya, restaurante asiático en Buenos Aires: sushi libre, ramen y la experiencia Chihiro. Reservá tu mesa online.">
+  <meta name="theme-color" content="#000000">
+  <title>Nosotros | Aburaya</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;700&family=Quicksand:wght@400;500;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <a href="index.html" class="marca" aria-label="Aburaya, ir al inicio">
+      <img src="img/logo.png" alt="" width="56" height="56">
+      <div>
+        <div class="marca-nombre">ABURAYA</div>
+        <div class="marca-sub">Restaurante Asiático</div>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+
+    <nav aria-label="Principal">
+      <ul class="nav" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="nosotros.html" class="activo" aria-current="page">Nosotros</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li>
+          <a href="carrito.html" class="carrito-icono" aria-label="Carrito de compras">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+            <span class="carrito-contador" aria-live="polite">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== NOSOTROS ===== -->
+  <main class="seccion-fondo nosotros">
+    <div class="texto-hero">
+      <p class="subtitulo">Sobre nosotros</p>
+      <h1 class="titulo-grande">Nuestra<br>esencia</h1>
+      <p class="intro">
+        Aburaya es un restaurante asiático que combina
+        sabores tradicionales con una propuesta
+        contemporánea, creando una experiencia
+        gastronómica única.
+      </p>
+      <div class="linea-naranja"></div>
+
+      <ul class="valores">
+        <li class="valor">
+          <!-- Icono sushi -->
+          <svg aria-hidden="true" viewBox="0 0 100 70" fill="none" stroke="#e2672b" stroke-width="3" stroke-linejoin="round">
+            <path d="M8 40 C8 22 30 12 52 12 C76 12 94 22 94 36 C94 52 72 62 48 62 C24 62 8 54 8 40 Z"/>
+            <path d="M14 30 C30 22 60 18 90 30" />
+            <path d="M30 18 L40 30 M48 14 L56 28 M66 15 L72 28 M80 20 L84 30"/>
+            <circle cx="30" cy="48" r="2" fill="#e2672b"/><circle cx="44" cy="52" r="2" fill="#e2672b"/><circle cx="60" cy="50" r="2" fill="#e2672b"/><circle cx="74" cy="46" r="2" fill="#e2672b"/>
+          </svg>
+          Ingredientes<br>frescos
+        </li>
+        <li class="valor">
+          <!-- Icono torii -->
+          <svg aria-hidden="true" viewBox="0 0 100 90" fill="#e2672b">
+            <path d="M8 6 H92 L88 16 H12 Z"/>
+            <rect x="18" y="28" width="64" height="8"/>
+            <rect x="24" y="16" width="10" height="70"/>
+            <rect x="66" y="16" width="10" height="70"/>
+            <rect x="45" y="16" width="10" height="12"/>
+          </svg>
+          Tradición<br>japonesa
+        </li>
+        <li class="valor">
+          <!-- Icono hoja -->
+          <svg aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="#e2672b" stroke-width="3" stroke-linecap="round">
+            <path d="M40 95 C45 70 50 50 48 10"/>
+            <path d="M48 10 C30 25 28 50 44 62 C52 45 56 25 48 10 Z"/>
+            <path d="M46 70 C60 50 80 48 92 50 C84 66 66 76 46 70 Z"/>
+            <path d="M42 82 C30 72 20 72 10 76 C20 86 32 88 42 82 Z"/>
+          </svg>
+          Innovación<br>en cada plato
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

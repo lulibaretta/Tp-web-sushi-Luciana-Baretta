@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aburaya, restaurante asiático en Buenos Aires: sushi libre, ramen y la experiencia Chihiro. Reservá tu mesa online.">
+  <meta name="theme-color" content="#000000">
+  <title>Contacto | Aburaya</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;700&family=Quicksand:wght@400;500;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header header--linea">
+    <a href="index.html" class="marca" aria-label="Aburaya, ir al inicio">
+      <img src="img/logo.png" alt="" width="56" height="56">
+      <div>
+        <div class="marca-nombre">ABURAYA</div>
+        <div class="marca-sub">Restaurante Asiático</div>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+
+    <nav aria-label="Principal">
+      <ul class="nav" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+        <li>
+          <a href="carrito.html" class="carrito-icono" aria-label="Carrito de compras">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+            <span class="carrito-contador" aria-live="polite">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== CONTACTO ===== -->
+  <main class="contacto">
+    <div>
+      <h1>CONTACTANOS</h1>
+
+      <div class="dato">
+        <!-- Icono ubicacion -->
+        <svg aria-hidden="true" viewBox="0 0 24 28" fill="none" stroke="#e2672b" stroke-width="1.5"><path d="M12 27 C12 27 2 16 2 10 a10 10 0 0 1 20 0 c0 6-10 17-10 17z"/><circle cx="12" cy="10" r="3.5"/></svg>
+        <div>
+          <h2 class="titulo-ancho">Visitanos</h2>
+          <p>Arenales 1234<br>Buenos Aires</p>
+        </div>
+      </div>
+
+      <div class="dato">
+        <!-- Icono reloj -->
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#e2672b" stroke-width="1.2"><circle cx="12" cy="12" r="11"/><path d="M12 5 V12 L17 16"/></svg>
+        <div>
+          <h2 class="titulo-ancho">Horarios</h2>
+          <p>Martes a Domingos<br>19:00 - 00:00 hs</p>
+        </div>
+      </div>
+
+      <div class="linea-naranja"></div>
+
+      <a href="reservar.html" class="boton boton--redondo">
+        Reservar mesa
+        <svg aria-hidden="true" class="flecha" viewBox="0 0 70 14" fill="currentColor"><rect x="0" y="6" width="60" height="2"/><path d="M56 0 L70 7 L56 14 Z"/></svg>
+      </a>
+    </div>
+
+    <div>
+      <!-- Mapa de Google interactivo (se puede mover y hacer zoom) -->
+      <iframe class="mapa"
+        src="https://maps.google.com/maps?q=Arenales%201234,%20Buenos%20Aires&z=16&output=embed"
+        loading="lazy" allowfullscreen title="Mapa Aburaya"></iframe>
+      <a class="link-mapa" target="_blank"
+        href="https://www.google.com/maps/search/?api=1&query=Arenales+1234+Buenos+Aires">
+        Abrir en Google Maps →
+      </a>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <a href="index.html" class="marca" aria-label="Aburaya, ir al inicio">
+      <img src="img/logo.png" alt="" width="80" height="80" loading="lazy">
+      <div>
+        <div class="marca-nombre">ABURAYA</div>
+        <div class="marca-sub">Restaurante Asiático</div>
+      </div>
+    </a>
+
+    <div class="footer-separador"></div>
+
+    <div class="redes">
+      <!-- Cambiar estos links por los reales del restaurante -->
+      <a href="https://www.instagram.com/aburaya" target="_blank" rel="noopener" aria-label="Instagram de Aburaya">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <a href="mailto:reservas@aburaya.com" aria-label="Enviar un mail a Aburaya">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14"/><path d="M2 5l10 8 10-8M2 19l7.5-7.5M22 19l-7.5-7.5"/></svg>
+      </a>
+      <a href="https://wa.me/5491100000000" target="_blank" rel="noopener" aria-label="WhatsApp de Aburaya">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

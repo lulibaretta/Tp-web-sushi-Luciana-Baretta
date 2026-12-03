@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aburaya, restaurante asiático en Buenos Aires: sushi libre, ramen y la experiencia Chihiro. Reservá tu mesa online.">
+  <meta name="theme-color" content="#000000">
+  <title>Experiencia Chihiro | Aburaya</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;700&family=Quicksand:wght@400;500;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <a href="index.html" class="marca" aria-label="Aburaya, ir al inicio">
+      <img src="img/logo.png" alt="" width="56" height="56">
+      <div>
+        <div class="marca-nombre">ABURAYA</div>
+        <div class="marca-sub">Restaurante Asiático</div>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+
+    <nav aria-label="Principal">
+      <ul class="nav" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="experiencia.html" class="activo" aria-current="page">Experiencia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li>
+          <a href="carrito.html" class="carrito-icono" aria-label="Carrito de compras">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+            <span class="carrito-contador" aria-live="polite">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== EXPERIENCIA ===== -->
+  <main class="seccion-fondo experiencia">
+    <!-- Video de fondo en loop. Si no carga, queda la imagen del CSS -->
+    <video class="video-fondo" src="img/experiencia.mp4" poster="img/fondo-experiencia.jpg"
+      autoplay muted loop playsinline aria-hidden="true"></video>
+
+    <div class="texto-hero">
+      <p class="subtitulo">Experiencia</p>
+      <h1 class="titulo-grande">Chihiro</h1>
+      <p class="destacado">Una noche para disfrutar, comer y sumergirse en el mundo de Chihiro.</p>
+      <p>
+        Disfrutá de El viaje de Chihiro mientras acompañás la película con una
+        propuesta de sushi pensada para la ocasión.
+      </p>
+      <div class="linea-naranja"></div>
+
+      <h2 class="titulo-ancho">Elegí tu experiencia:</h2>
+
+      <div class="opciones">
+        <article class="opcion">
+          <h3>Película + Sushi Libre</h3>
+          <p>Disfrutá de la película y accedé a una selección libre de piezas de sushi durante la función.</p>
+        </article>
+        <article class="opcion">
+          <h3>Película + Sushi a la Carta</h3>
+          <p>Disfrutá de la película y elegí tus piezas favoritas de nuestra carta de sushi.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

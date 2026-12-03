@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aburaya, restaurante asiático en Buenos Aires: sushi libre, ramen y la experiencia Chihiro. Reservá tu mesa online.">
+  <meta name="theme-color" content="#000000">
+  <title>Tienda y carrito | Aburaya</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;700&family=Quicksand:wght@400;500;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <a href="index.html" class="marca" aria-label="Aburaya, ir al inicio">
+      <img src="img/logo.png" alt="" width="56" height="56">
+      <div>
+        <div class="marca-nombre">ABURAYA</div>
+        <div class="marca-sub">Restaurante Asiático</div>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+
+    <nav aria-label="Principal">
+      <ul class="nav" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li>
+          <a href="carrito.html" class="carrito-icono activo" aria-current="page" aria-label="Carrito de compras">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+            <span class="carrito-contador" aria-live="polite">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== TIENDA DE MERCH ===== -->
+  <main class="pagina-simple">
+    <a href="menu.html" class="volver">← Ver el menú</a>
+    <p class="subtitulo">Llevate un pedacito de Aburaya</p>
+    <h1 class="titulo-grande">Merch</h1>
+
+    <div class="productos productos--merch">
+      <article class="producto">
+        <img src="img/merch/remera-aburaya.jpg" alt="Remera negra con el logo de Aburaya estampado en blanco" width="800" height="600" loading="lazy">
+        <h3>Remera Aburaya</h3>
+        <p>Remera negra de algodón con el logo del restaurante.</p>
+        <span class="precio">$22.000</span>
+        <button class="btn-agregar" data-id="m1" data-nombre="Remera Aburaya" data-precio="22000">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <img src="img/merch/remera-chihiro.jpg" alt="Remera crema con estampa de un torii rojo frente al sol" width="800" height="600" loading="lazy">
+        <h3>Remera El viaje de Chihiro</h3>
+        <p>Remera crema con estampa del torii y el sol.</p>
+        <span class="precio">$22.000</span>
+        <button class="btn-agregar" data-id="m2" data-nombre="Remera El viaje de Chihiro" data-precio="22000">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <img src="img/merch/botella-chihiro.jpg" alt="Botella térmica naranja con un torii al atardecer y el logo de Aburaya" width="800" height="600" loading="lazy">
+        <h3>Botellita El viaje de Chihiro</h3>
+        <p>Botella térmica de acero con el torii al atardecer y el logo.</p>
+        <span class="precio">$15.000</span>
+        <button class="btn-agregar" data-id="m3" data-nombre="Botellita El viaje de Chihiro" data-precio="15000">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <img src="img/merch/taza-aburaya.jpg" alt="Taza negra con el logo de Aburaya junto a una tetera" width="800" height="600" loading="lazy">
+        <h3>Taza Aburaya</h3>
+        <p>Taza de cerámica negra de 350 ml, con interior naranja.</p>
+        <span class="precio">$9.500</span>
+        <button class="btn-agregar" data-id="m4" data-nombre="Taza Aburaya" data-precio="9500">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <img src="img/merch/tote-aburaya.jpg" alt="Tote bag de lienzo crudo con el logo de Aburaya" width="800" height="600" loading="lazy">
+        <h3>Tote bag Aburaya</h3>
+        <p>Bolsa de lienzo de algodón crudo para todos los días.</p>
+        <span class="precio">$12.000</span>
+        <button class="btn-agregar" data-id="m5" data-nombre="Tote bag Aburaya" data-precio="12000">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <img src="img/merch/palillos-aburaya.jpg" alt="Palillos de madera en caja negra con el logo de Aburaya" width="800" height="600" loading="lazy">
+        <h3>Set de palillos</h3>
+        <p>Par de palillos de madera en su caja con logo.</p>
+        <span class="precio">$8.000</span>
+        <button class="btn-agregar" data-id="m6" data-nombre="Set de palillos" data-precio="8000">Agregar al carrito</button>
+      </article>
+    </div>
+
+    <!-- ===== CARRITO (E-COMMERCE) ===== -->
+    <h2 class="titulo-grande titulo-seccion" id="carrito">Tu carrito</h2>
+
+    <!-- La tabla con los productos la arma app.js -->
+    <div id="carrito-contenido"></div>
+
+    <form id="form-pedido" class="formulario oculto">
+      <div class="campo">
+        <label for="pedido-nombre">Nombre</label>
+        <input type="text" id="pedido-nombre" autocomplete="name" required>
+      </div>
+      <div class="campo">
+        <label for="pedido-telefono">Teléfono</label>
+        <input type="tel" id="pedido-telefono" autocomplete="tel" inputmode="tel" required>
+      </div>
+      <div class="campo">
+        <label for="pedido-entrega">Entrega</label>
+        <select id="pedido-entrega">
+          <option>Retiro en el local</option>
+          <option>Envío a domicilio</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="pedido-pago">Pago</label>
+        <select id="pedido-pago">
+          <option>Efectivo</option>
+          <option>Transferencia</option>
+          <option>Mercado Pago</option>
+        </select>
+      </div>
+      <div class="campo campo--completo">
+        <label for="pedido-direccion">Dirección (si es envío)</label>
+        <input type="text" id="pedido-direccion" autocomplete="street-address">
+      </div>
+      <p id="pedido-error" class="error" role="alert"></p>
+      <button type="submit" class="boton">
+        Finalizar compra
+        <svg aria-hidden="true" class="flecha" viewBox="0 0 70 14" fill="currentColor"><rect x="0" y="6" width="60" height="2"/><path d="M56 0 L70 7 L56 14 Z"/></svg>
+      </button>
+    </form>
+
+    <div id="pedido-ok" class="confirmacion oculto" role="status">
+      <h2>¡Pedido recibido!</h2>
+      <p id="pedido-mensaje"></p>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <a href="index.html" class="marca" aria-label="Aburaya, ir al inicio">
+      <img src="img/logo.png" alt="" width="80" height="80" loading="lazy">
+      <div>
+        <div class="marca-nombre">ABURAYA</div>
+        <div class="marca-sub">Restaurante Asiático</div>
+      </div>
+    </a>
+
+    <div class="footer-separador"></div>
+
+    <div class="redes">
+      <!-- Cambiar estos links por los reales del restaurante -->
+      <a href="https://www.instagram.com/aburaya" target="_blank" rel="noopener" aria-label="Instagram de Aburaya">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <a href="mailto:reservas@aburaya.com" aria-label="Enviar un mail a Aburaya">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14"/><path d="M2 5l10 8 10-8M2 19l7.5-7.5M22 19l-7.5-7.5"/></svg>
+      </a>
+      <a href="https://wa.me/5491100000000" target="_blank" rel="noopener" aria-label="WhatsApp de Aburaya">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
